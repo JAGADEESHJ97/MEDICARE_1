@@ -1,0 +1,70 @@
+{
+  "medications": [],
+  "prescriptions": [
+    {
+      "id": "RX8B83FT",
+      "patientName": "st",
+      "doctorName": "Dr. Current User",
+      "medication": "webeb",
+      "dosage": "gfb",
+      "quantity": "sdbsb",
+      "instructions": "sgdb",
+      "issueDate": "2025-10-28",
+      "expiryDate": "2025-11-28",
+      "status": "dispensed",
+      "validated": true
+    },
+    {
+      "id": "TEST123",
+      "patientName": "Test Patient",
+      "doctorName": "Dr. Test",
+      "medication": "Test Medication",
+      "dosage": "100mg",
+      "quantity": "30",
+      "instructions": "Test instructions",
+      "issueDate": "2025-10-28",
+      "expiryDate": "2025-11-28",
+      "status": "dispensed",
+      "validated": true
+    },
+    {
+      "id": "RXWGLP92",
+      "patientName": "ranjan",
+      "doctorName": "Dr. Current User",
+      "medication": "dolo",
+      "dosage": "650",
+      "quantity": "1 ",
+      "instructions": "after dinner",
+      "issueDate": "2025-10-28",
+      "expiryDate": "2025-11-28",
+      "status": "dispensed",
+      "validated": true
+    },
+    {
+      "id": "RX3N8EX9",
+      "patientName": "j",
+      "doctorName": "Dr. Current User",
+      "medication": "A",
+      "dosage": "50ml",
+      "quantity": "1",
+      "instructions": "",
+      "issueDate": "2025-10-28",
+      "expiryDate": "2025-11-27",
+      "status": "dispensed",
+      "validated": true
+    },
+    {
+      "id": "RXTIXM4P",
+      "patientName": "km",
+      "doctorName": "Dr. Current User",
+      "medication": "m",
+      "dosage": "5ml",
+      "quantity": "",
+      "instructions": "",
+      "issueDate": "2025-10-28",
+      "expiryDate": "2025-11-27",
+      "status": "dispensed",
+      "validated": true
+    }
+  ]
+}
